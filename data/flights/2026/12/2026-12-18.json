@@ -1,0 +1,12 @@
+{
+  "day": "2026-12-18",
+  "source": "רשות שדות התעופה, data.gov.il/dataset/flydata",
+  "updated": "2026-12-14T22:27:11.132Z",
+  "flights": {
+    "A|6H 726|2026-12-18T00:10:00": {"code":"6H 726","airline":"ISRAIR AIRLINES","dir":"A","sched":"2026-12-18T00:10:00","est":"2026-12-18T00:10:00","iata":"BUD","city":"בודפשט","country":"הונגריה","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-14T22:27:11.132Z","lastChange":"2026-12-14T22:27:11.132Z","maxEst":"2026-12-18T00:10:00"},
+    "A|6H 912|2026-12-18T00:05:00": {"code":"6H 912","airline":"ISRAIR AIRLINES","dir":"A","sched":"2026-12-18T00:05:00","est":"2026-12-18T00:05:00","iata":"ZNZ","city":"זנזיבר","country":"טנזניה","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-14T22:27:11.132Z","lastChange":"2026-12-14T22:27:11.132Z","maxEst":"2026-12-18T00:05:00"},
+    "D|AM 7895|2026-12-18T00:05:00": {"code":"AM 7895","airline":"AERO MEXICO","dir":"D","sched":"2026-12-18T00:05:00","est":"2026-12-18T00:05:00","iata":"JFK","city":"ניו יורק","country":"ארצות הברית","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-14T22:27:11.132Z","lastChange":"2026-12-14T22:27:11.132Z","maxEst":"2026-12-18T00:05:00"},
+    "D|DL 7426|2026-12-18T00:05:00": {"code":"DL 7426","airline":"DELTA AIRLINES","dir":"D","sched":"2026-12-18T00:05:00","est":"2026-12-18T00:05:00","iata":"JFK","city":"ניו יורק","country":"ארצות הברית","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-14T22:27:11.132Z","lastChange":"2026-12-14T22:27:11.132Z","maxEst":"2026-12-18T00:05:00"},
+    "D|LY 003|2026-12-18T00:05:00": {"code":"LY 003","airline":"EL AL ISRAEL AIRLINES","dir":"D","sched":"2026-12-18T00:05:00","est":"2026-12-18T00:05:00","iata":"JFK","city":"ניו יורק","country":"ארצות הברית","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-14T22:27:11.132Z","lastChange":"2026-12-14T22:27:11.132Z","maxEst":"2026-12-18T00:05:00"}
+  }
+}
