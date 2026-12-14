@@ -47,6 +47,8 @@ for (const [day, list] of byDay) {
   old.updated = now;
   mkdirSync(dirname(p), { recursive: true });
   const sorted = Object.fromEntries(Object.entries(old.flights).sort(([a], [b]) => a.localeCompare(b)));
-  writeFileSync(p, JSON.stringify({ day, source: 'רשות שדות התעופה, data.gov.il/dataset/flydata', updated: old.updated, flights: sorted }, null, 0) + '\n');
+  // שורה לכל טיסה, כדי ששינוי קטן יישמר ב-git כהבדל קטן ולא כקובץ חדש
+  const body = Object.entries(sorted).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
+  writeFileSync(p, `{\n  "day": ${JSON.stringify(day)},\n  "source": "רשות שדות התעופה, data.gov.il/dataset/flydata",\n  "updated": ${JSON.stringify(old.updated)},\n  "flights": {\n${body}\n  }\n}\n`);
 }
 console.log(`records=${j.result.records.length} days=${byDay.size} changed=${changed}`);
