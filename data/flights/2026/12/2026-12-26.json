@@ -1,0 +1,12 @@
+{
+  "day": "2026-12-26",
+  "source": "רשות שדות התעופה, data.gov.il/dataset/flydata",
+  "updated": "2026-12-22T22:49:46.102Z",
+  "flights": {
+    "A|LH 682|2026-12-26T00:35:00": {"code":"LH 682","airline":"LUFTHANSA","dir":"A","sched":"2026-12-26T00:35:00","est":"2026-12-26T00:35:00","iata":"MUC","city":"מינכן","country":"גרמניה","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-22T22:49:46.102Z","lastChange":"2026-12-22T22:49:46.102Z","maxEst":"2026-12-26T00:35:00"},
+    "A|OS 083|2026-12-26T00:40:00": {"code":"OS 083","airline":"AUSTRIAN AIRLINES","dir":"A","sched":"2026-12-26T00:40:00","est":"2026-12-26T00:40:00","iata":"VIE","city":"וינה","country":"אוסטריה","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-22T22:49:46.102Z","lastChange":"2026-12-22T22:49:46.102Z","maxEst":"2026-12-26T00:40:00"},
+    "D|ET 405|2026-12-26T00:45:00": {"code":"ET 405","airline":"ETHIOPIAN AIRLINES","dir":"D","sched":"2026-12-26T00:45:00","est":"2026-12-26T00:45:00","iata":"ADD","city":"אדיס אבבה","country":"אתיופיה","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-22T22:49:46.102Z","lastChange":"2026-12-22T22:49:46.102Z","maxEst":"2026-12-26T00:45:00"},
+    "D|LY 8807|2026-12-26T00:45:00": {"code":"LY 8807","airline":"EL AL ISRAEL AIRLINES","dir":"D","sched":"2026-12-26T00:45:00","est":"2026-12-26T00:45:00","iata":"ADD","city":"אדיס אבבה","country":"אתיופיה","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-22T22:49:46.102Z","lastChange":"2026-12-22T22:49:46.102Z","maxEst":"2026-12-26T00:45:00"},
+    "D|UA 141|2026-12-26T00:20:00": {"code":"UA 141","airline":"UNITED AIRLINES","dir":"D","sched":"2026-12-26T00:20:00","est":"2026-12-26T00:20:00","iata":"ORD","city":"שיקאגו","country":"ארצות הברית","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-22T22:49:46.102Z","lastChange":"2026-12-22T22:49:46.102Z","maxEst":"2026-12-26T00:20:00"}
+  }
+}
