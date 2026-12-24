@@ -1,7 +1,7 @@
 {
   "day": "2026-12-23",
   "source": "רשות שדות התעופה, data.gov.il/dataset/flydata",
-  "updated": "2026-12-23T22:51:52.575Z",
+  "updated": "2026-12-24T01:19:25.151Z",
   "flights": {
     "A|4V 515|2026-12-23T18:55:00": {"code":"4V 515","airline":"SKY UP NISTRU","dir":"A","sched":"2026-12-23T18:55:00","est":"2026-12-23T18:54:00","iata":"RMO","city":"קישינב","country":"מולדובה","term":3,"status":"LANDED","statusHe":"נחתה","firstSeen":"2026-12-20T17:04:55.365Z","lastChange":"2026-12-23T17:55:38.638Z","maxEst":"2026-12-23T18:55:00"},
     "A|6H 044|2026-12-23T09:30:00": {"code":"6H 044","airline":"ISRAIR AIRLINES","dir":"A","sched":"2026-12-23T09:30:00","est":"2026-12-23T09:16:00","iata":"ETM","city":"אילת - רמון","country":"ישראל","term":1,"status":"LANDED","statusHe":"נחתה","firstSeen":"2026-12-20T07:58:04.243Z","lastChange":"2026-12-23T09:00:39.778Z","maxEst":"2026-12-23T09:30:00"},
@@ -598,6 +598,6 @@
     "D|W9 5302|2026-12-23T15:20:00": {"code":"W9 5302","airline":"WIZZ UK","dir":"D","sched":"2026-12-23T15:20:00","est":"2026-12-23T15:57:00","iata":"LTN","city":"לונדון לוטון","country":"בריטניה","term":3,"status":"DEPARTED","statusHe":"המריאה","firstSeen":"2026-12-20T14:01:35.936Z","lastChange":"2026-12-23T14:17:25.608Z","maxEst":"2026-12-23T15:57:00"},
     "D|W9 5306|2026-12-23T21:05:00": {"code":"W9 5306","airline":"WIZZ UK","dir":"D","sched":"2026-12-23T21:05:00","est":"2026-12-23T22:23:00","iata":"LTN","city":"לונדון לוטון","country":"בריטניה","term":3,"status":"DEPARTED","statusHe":"המריאה","firstSeen":"2026-12-20T19:49:12.527Z","lastChange":"2026-12-23T20:54:43.825Z","maxEst":"2026-12-23T22:23:00"},
     "D|W9 5804|2026-12-23T21:55:00": {"code":"W9 5804","airline":"WIZZ UK","dir":"D","sched":"2026-12-23T21:55:00","est":"2026-12-23T23:02:00","iata":"LGW","city":"לונדון","country":"בריטניה","term":3,"status":"DEPARTED","statusHe":"המריאה","firstSeen":"2026-12-20T21:04:14.231Z","lastChange":"2026-12-23T21:51:52.493Z","maxEst":"2026-12-23T23:02:00"},
-    "D|WZ 016|2026-12-23T23:55:00": {"code":"WZ 016","airline":"RED WINGS AIRLINES","dir":"D","sched":"2026-12-23T23:55:00","est":"2026-12-24T01:20:00","iata":"ZIA","city":"מוסקבה","country":"רוסיה","term":3,"status":"ON TIME","statusHe":"בזמן","firstSeen":"2026-12-20T22:56:32.267Z","lastChange":"2026-12-23T20:54:43.825Z","maxEst":"2026-12-24T01:20:00"}
+    "D|WZ 016|2026-12-23T23:55:00": {"code":"WZ 016","airline":"RED WINGS AIRLINES","dir":"D","sched":"2026-12-23T23:55:00","est":"2026-12-24T01:52:00","iata":"ZIA","city":"מוסקבה","country":"רוסיה","term":3,"status":"DEPARTED","statusHe":"המריאה","firstSeen":"2026-12-20T22:56:32.267Z","lastChange":"2026-12-24T01:19:25.151Z","maxEst":"2026-12-24T01:52:00"}
   }
 }
