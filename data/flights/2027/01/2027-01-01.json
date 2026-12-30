@@ -1,10 +1,10 @@
 {
   "day": "2027-01-01",
   "source": "רשות שדות התעופה, data.gov.il/dataset/flydata",
-  "updated": "2026-12-29T22:48:36.459Z",
+  "updated": "2026-12-30T16:58:06.580Z",
   "flights": {
     "A|6H 044|2027-01-01T10:45:00": {"code":"6H 044","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T10:45:00","est":"2027-01-01T10:45:00","iata":"ETM","city":"אילת - רמון","country":"ישראל","term":1,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-29T09:08:42.655Z","lastChange":"2026-12-29T09:08:42.655Z","maxEst":"2027-01-01T10:45:00"},
-    "A|6H 058|2027-01-01T00:30:00": {"code":"6H 058","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T00:30:00","est":"2027-01-01T00:30:00","iata":"ETM","city":"אילת - רמון","country":"ישראל","term":1,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-28T22:54:35.828Z","lastChange":"2026-12-28T22:54:35.828Z","maxEst":"2027-01-01T00:30:00"},
+    "A|6H 058|2027-01-01T00:30:00": {"code":"6H 058","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T00:30:00","est":"2027-01-01T00:30:00","iata":"ETM","city":"אילת - רמון","country":"ישראל","term":1,"status":"CANCELED","statusHe":"מבוטלת","firstSeen":"2026-12-28T22:54:35.828Z","lastChange":"2026-12-30T16:58:06.580Z","maxEst":"2027-01-01T00:30:00"},
     "A|6H 182|2027-01-01T01:55:00": {"code":"6H 182","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T01:55:00","est":"2027-01-01T01:55:00","iata":"MAD","city":"מדריד","country":"ספרד","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-29T02:02:07.742Z","lastChange":"2026-12-29T02:02:07.742Z","maxEst":"2027-01-01T01:55:00"},
     "A|6H 348|2027-01-01T00:30:00": {"code":"6H 348","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T00:30:00","est":"2027-01-01T00:30:00","iata":"FCO","city":"רומא","country":"איטליה","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-28T22:54:35.828Z","lastChange":"2026-12-28T22:54:35.828Z","maxEst":"2027-01-01T00:30:00"},
     "A|6H 562|2027-01-01T15:20:00": {"code":"6H 562","airline":"ISRAIR AIRLINES","dir":"A","sched":"2027-01-01T15:20:00","est":"2027-01-01T15:20:00","iata":"ATH","city":"אתונה","country":"יוון","term":3,"status":"NOT FINAL","statusHe":"לא סופי","firstSeen":"2026-12-29T14:12:21.889Z","lastChange":"2026-12-29T14:12:21.889Z","maxEst":"2027-01-01T15:20:00"},
